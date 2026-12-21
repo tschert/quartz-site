@@ -34,7 +34,7 @@ His career spans graphic and interface design in the early 1990s, art and cultur
 | 2002–05 | Course lead "Leuchtathletik" (LED and media design), Institute for Media Art, University of Applied Arts Vienna |
 | 1997–98 | Researcher, Austrian Academy of Sciences, Research Unit for Socio-Economics; EU projects Web4Groups and Telematics for Research → [[Web4Groups]] |
 | 1995 | Junior Fellow, International Research Center for Cultural Studies (IFK), Vienna; mentor Thomas Levin, Princeton University ("Archaeology of Virtuality") |
-| 1991–97 | PhD, University of Vienna, Institute for Philosophy and Sociology of Science; thesis "Medien.Kulturen.Wirklichkeiten" on the cultural dimension of old and new media; supervisors Helga Nowotny and Ulrike Felt → [[Projekte/medien.kulturen.wirklichkeiten|Medien.Kulturen.Wirklichkeiten]] |
+| 1991–97 | PhD, University of Vienna, Institute for Philosophy and Sociology of Science; thesis "Medien.Kulturen.Wirklichkeiten" on the cultural dimension of old and new media; supervisors Helga Nowotny and Ulrike Felt → [[Projekte/medien.kulturen.wirklichkeiten\|Medien.Kulturen.Wirklichkeiten]] |
 | 1989–90 | Guest studies in communication theory with Roy Ascott, University of Applied Arts Vienna |
 | 1984–91 | Diploma in political science, University of Vienna; supervisor Emmerich Tálos; thesis "Ungleichzeitige Moderne" → [[Ungleichzeitige Moderne]] |
 
@@ -61,7 +61,7 @@ Founding member and head of the Media Architecture Institute (since 2009) → [[
 
 | Years | Work | Role and result |
 | --- | --- | --- |
-| 2026 | MESH Festival Basel | Host of the session "Ethics for Intelligent Infrastructures of Care" with Martijn de Waal; opening talk → [[Ethics for Intelligent Infrastructures of Care]] |
+| 2026 | [MESH Festival Basel](https://meshfestival.ch/en) | Host of the session "Ethics for Intelligent Infrastructures of Care" with Martijn de Waal; opening talk → [[Ethics for Intelligent Infrastructures of Care]] |
 | 2025 | [[Media Architecture Biennale, Bangkok, 2025]] | Chair of the awards |
 | 2023 | [[Media Architecture Biennale, Toronto, 2023]] | Chair of the awards |
 | 2020/21 | [[Media Architecture Biennale, Amsterdam, 2020]] | Chair of the awards |
@@ -136,7 +136,7 @@ Founding member and head of the Media Architecture Institute (since 2009) → [[
 - Tscherteu, G. (1993): [[Interface-Design im Prozess der Software-Entwicklung - Von Engineering zu Design|Interface-Design im Prozess der Software-Entwicklung – von „Engineering“ zu „Design“]]. EDVG.
 
 **Commons, community governance and group decisions**
-- Tscherteu, G. (2026): [[Ethics for Intelligent Infrastructures of Care]]. Opening talk, MESH Festival Basel (session of the Media Architecture Biennale).
+- Tscherteu, G. (2026): [[Ethics for Intelligent Infrastructures of Care]]. Opening talk, [MESH Festival Basel](https://meshfestival.ch/en) (session of the Media Architecture Biennale).
 - De Waal, M., Tscherteu, G. (2023): [[Urban Commons]]. In: Media Architecture Compendium Vol. 2. avedition.
 - Tscherteu, G. (2021): [[Gemeinschaffen - Grundbegriffe und Positionen|Gemeinschaffen. Grundbegriffe und Positionen]]. realitylab / blog.gemeinschaffen.com.
 - Tscherteu, G. (2000): [[Teledemokratie als Chance und Missverstaendnis (full paper)|Teledemokratie als Chance und Missverständnis]]. cyberhelvetia.ch.
