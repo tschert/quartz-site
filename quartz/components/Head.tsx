@@ -27,9 +27,22 @@ export default (() => {
     const baseDir = fileData.slug === "404" ? path : pathToRoot(fileData.slug!)
     const iconPath = joinSegments(baseDir, "static/icon.png")
 
-    // Url of current page
+    // Url of current page (index pages map to their folder URL)
+    const slug = fileData.slug!
+    const canonicalPath =
+      slug === "index" ? "" : slug.endsWith("/index") ? slug.slice(0, -"index".length) : slug
     const socialUrl =
-      fileData.slug === "404" ? url.toString() : joinSegments(url.toString(), fileData.slug!)
+      slug === "404" || slug === "index" ? url.toString() : joinSegments(url.toString(), canonicalPath)
+    const isHome = slug === "index"
+    const personJsonLd = {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      name: "Gernot Tscherteu",
+      url: url.toString(),
+      image: `https://${cfg.baseUrl}/static/gernot.png`,
+      worksFor: { "@type": "Organization", name: "realitylab", url: "https://www.realitylab.at" },
+      sameAs: ["https://www.realitylab.at", "https://diehauswirtschaft.at"],
+    }
 
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some((e) => e.name === "CustomOgImages")
     const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
@@ -86,6 +99,13 @@ export default (() => {
             <meta property="twitter:domain" content={cfg.baseUrl}></meta>
             <meta property="og:url" content={socialUrl}></meta>
             <meta property="twitter:url" content={socialUrl}></meta>
+            {slug !== "404" && <link rel="canonical" href={socialUrl} />}
+            {isHome && (
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+              />
+            )}
           </>
         )}
 
