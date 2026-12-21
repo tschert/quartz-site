@@ -2,7 +2,7 @@
 description: Über Gernot Tscherteu – Sozialwissenschaftler, Medientheoretiker, Interaktionsdesigner, Kurator und Gründer von realitylab; 35 Jahre an der Schnittstelle von Medien, Gestaltung und Gesellschaft.
 ---
 
-*English version → [[Bio in english]]*
+*English version → [[Bio in english]] · Lebenslauf als PDF → [[Dr. Gernot Tscherteu – Lebenslauf.pdf|Lebenslauf]], [[Dr. Gernot Tscherteu – Lebenslauf (KAMI4Austria).pdf|Lebenslauf (KAMI4Austria)]]*
 
 **Mag. Dr. Gernot Tscherteu** (*1965 in Klagenfurt) ist Sozialwissenschaftler, Medientheoretiker und Gestalter und lebt in Wien. Er ist Gründer und Geschäftsführer der [[realitylab Projekte|realitylab GmbH]] und Leiter des Media Architecture Institute.
 

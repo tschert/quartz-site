@@ -2,7 +2,7 @@
 description: About Gernot Tscherteu – social scientist, media theorist, interaction designer, curator and founder of realitylab; 35 years at the intersection of media, design and society.
 ---
 
-*Deutsche Version → [[Biografie (dt.)]]*
+*Deutsche Version → [[Biografie (dt.)]] · CV as PDF → [[_assets/Dr. Gernot Tscherteu – CV (KAMI4Austria).pdf|CV (KAMI4Austria)]]*
 
 **Mag. Dr. Gernot Tscherteu** (*1965 in Klagenfurt) is a social scientist, media theorist and designer based in Vienna. He is founder and CEO of [[realitylab Projekte|realitylab GmbH]] and head of the Media Architecture Institute.
 
