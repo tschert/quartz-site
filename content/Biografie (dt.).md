@@ -61,7 +61,7 @@ Gründungsmitglied und Leiter des Media Architecture Institute (seit 2009) → [
 
 | Jahre | Tätigkeit | Rolle und Ergebnis |
 | --- | --- | --- |
-| 2026 | [MESH Festival Basel](https://meshfestival.ch/en) | Gastgeber der Session „Ethics for Intelligent Infrastructures of Care“ mit Martijn de Waal; Einführungsvortrag → [[Ethics for Intelligent Infrastructures of Care]] |
+| 2026 | [MESH Festival Basel](https://meshfestival.ch/events/dr-caroline-emmer-de-albuquerque-green-dr-viktor-bedo-oleg-lavrovsky-dr-gernot-tscherteu-prof-martijn-de-waal/de) | Gastgeber der Session „Ethics for Intelligent Infrastructures of Care“ mit Martijn de Waal; Einführungsvortrag → [[Ethics for Intelligent Infrastructures of Care]] |
 | 2025 | [[Media Architecture Biennale, Bangkok, 2025]] | Leitung der Awards |
 | 2023 | [[Media Architecture Biennale, Toronto, 2023]] | Leitung der Awards |
 | 2020/21 | [[Media Architecture Biennale, Amsterdam, 2020]] | Leitung der Awards |
@@ -136,7 +136,7 @@ Gründungsmitglied und Leiter des Media Architecture Institute (seit 2009) → [
 - Tscherteu, G. (1993): [[Interface-Design im Prozess der Software-Entwicklung - Von Engineering zu Design|Interface-Design im Prozess der Software-Entwicklung – von „Engineering“ zu „Design“]]. EDVG.
 
 **Commons, Selbstverwaltung und Gruppenentscheidungen**
-- Tscherteu, G. (2026): [[Ethics for Intelligent Infrastructures of Care]]. Einführungsvortrag, [MESH Festival Basel](https://meshfestival.ch/en) (Session der Media Architecture Biennale).
+- Tscherteu, G. (2026): [[Ethics for Intelligent Infrastructures of Care]]. Einführungsvortrag, [MESH Festival Basel](https://meshfestival.ch/events/dr-caroline-emmer-de-albuquerque-green-dr-viktor-bedo-oleg-lavrovsky-dr-gernot-tscherteu-prof-martijn-de-waal/de) (Session der Media Architecture Biennale).
 - De Waal, M., Tscherteu, G. (2023): [[Urban Commons]]. In: Media Architecture Compendium Vol. 2. avedition.
 - Tscherteu, G. (2021): [[Gemeinschaffen - Grundbegriffe und Positionen|Gemeinschaffen. Grundbegriffe und Positionen]]. realitylab / blog.gemeinschaffen.com.
 - Tscherteu, G. (2000): [[Teledemokratie als Chance und Missverstaendnis (full paper)|Teledemokratie als Chance und Missverständnis]]. cyberhelvetia.ch.
